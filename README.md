@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://linkedin.com/in/ehiber"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:ehiber5@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <br/>📍 Caracas, Venezuela
+  <a href="https://www.google.com/maps/place/Caracas,+Venezuela"><img src="https://img.shields.io/badge/📍_Caracas,_Venezuela-1f2937?style=for-the-badge" alt="Caracas, Venezuela"/></a>
 </p>
 
 - 🔭 Currently building **multi-agent systems** that coordinate LLMs, tools and automations
@@ -95,5 +95,9 @@ I work every day with AI coding agents and LLM APIs, and I review what they prod
 ## 📈 Contributions
 
 <p align="center">
-  <a href="https://github.com/ehiber"><img src="https://ghchart.rshah.org/0F766E/ehiber" alt="Ehiber's GitHub contribution heatmap"/></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+    <img src="./profile-3d-contrib/profile-green-animate.svg" alt="Ehiber's GitHub contributions as a 3D city" />
+  </picture>
 </p>
